@@ -1,0 +1,13 @@
+apiVersion: v2
+name: model-api
+description: Helm chart for MLOps Model API deployment
+type: application
+version: 1.0.0
+appVersion: "1.0.0"
+keywords:
+  - mlops
+  - machine-learning
+  - api
+  - fastapi
+maintainers:
+  - name: MLOps Team
